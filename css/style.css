@@ -639,6 +639,42 @@ body {
     font-size: 0.85rem;
 }
 
+/* ==================== 학위 배지 ==================== */
+.degree-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.degree-badge.degree-any {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%);
+    color: white;
+}
+
+.degree-badge.degree-bachelor {
+    background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+    color: white;
+}
+
+.degree-badge.degree-master {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%);
+    color: white;
+}
+
+.degree-badge.degree-phd {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+    color: white;
+}
+
+.degree-badge .degree-icon {
+    font-size: 1rem;
+}
+
 /* ==================== 반응형 디자인 ==================== */
 @media (max-width: 768px) {
     .nav-menu {

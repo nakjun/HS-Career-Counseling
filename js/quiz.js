@@ -101,6 +101,56 @@ const quizData = {
                 { text: "AI/ML 분야의 연구원 또는 데이터 사이언티스트", scores: { ml: 2, data: 2 } },
                 { text: "프로젝트를 성공으로 이끄는 PM 또는 CTO", scores: { pm: 2, devops: 1, architect: 1 } }
             ]
+        },
+        {
+            id: 11,
+            question: "학교 과제를 할 때 당신의 스타일은?",
+            options: [
+                { text: "효율적인 코드 구조와 성능 최적화에 집중한다", scores: { backend: 2, architect: 1 } },
+                { text: "결과물의 시각적 완성도를 높이는 데 공을 들인다", scores: { frontend: 2, designer: 2 } },
+                { text: "데이터를 수집하고 분석 결과를 도출하는 것을 좋아한다", scores: { data: 2, ml: 1 } },
+                { text: "팀원들의 역할을 배분하고 일정을 관리한다", scores: { pm: 2, devops: 1 } }
+            ]
+        },
+        {
+            id: 12,
+            question: "새로운 기술을 배울 때 선호하는 방식은?",
+            options: [
+                { text: "공식 문서를 꼼꼼히 읽고 원리를 이해한다", scores: { backend: 2, architect: 1 } },
+                { text: "튜토리얼을 따라 하며 바로 결과물을 만들어본다", scores: { frontend: 2, designer: 1 } },
+                { text: "관련 논문이나 연구 자료를 찾아본다", scores: { ml: 2, data: 1 } },
+                { text: "실제 프로젝트에 적용해보며 배운다", scores: { devops: 2, pm: 1 } }
+            ]
+        },
+        {
+            id: 13,
+            question: "가장 관심 있는 IT 트렌드는?",
+            options: [
+                { text: "마이크로서비스, 서버리스 아키텍처", scores: { backend: 2, architect: 2 } },
+                { text: "새로운 프레임워크와 UI/UX 트렌드", scores: { frontend: 2, designer: 1 } },
+                { text: "생성형 AI, LLM, 자율주행 기술", scores: { ml: 2, data: 1 } },
+                { text: "클라우드 네이티브, 컨테이너 오케스트레이션", scores: { devops: 2, architect: 1 } }
+            ]
+        },
+        {
+            id: 14,
+            question: "팀 프로젝트에서 맡고 싶은 역할은?",
+            options: [
+                { text: "핵심 기능의 로직을 설계하고 구현하는 역할", scores: { backend: 2, ml: 1 } },
+                { text: "사용자가 보는 화면을 구현하는 역할", scores: { frontend: 2, designer: 1 } },
+                { text: "데이터를 수집/분석하고 인사이트를 도출하는 역할", scores: { data: 2, ml: 1 } },
+                { text: "전체 일정과 방향을 조율하는 역할", scores: { pm: 2, architect: 1 } }
+            ]
+        },
+        {
+            id: 15,
+            question: "스트레스를 받을 때 나타나는 모습은?",
+            options: [
+                { text: "혼자 조용히 문제를 분석하고 해결책을 찾는다", scores: { backend: 2, ml: 1 } },
+                { text: "일단 손을 움직여 무언가를 만들어본다", scores: { frontend: 2, designer: 1 } },
+                { text: "상황을 객관적으로 데이터화해서 정리한다", scores: { data: 2, architect: 1 } },
+                { text: "동료들과 대화하며 해결 방안을 모색한다", scores: { pm: 2, devops: 1 } }
+            ]
         }
     ],
     results: {
